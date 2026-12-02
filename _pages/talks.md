@@ -37,6 +37,13 @@ permalink: /talks/
 <li><em>Humanities and Social Sciences Communications</em> (Nature Portfolio)</li>
 <li><em>Energy Research &amp; Social Science</em></li>
 <li><em>Futures</em></li>
+<li><em>Science, Technology, &amp; Human Values</em></li>
+<li><em>Social Studies of Science</em></li>
+<li><em>Information, Communication &amp; Society</em></li>
+<li><em>Environmental Sociology</em></li>
+<li><em>Journal of Environmental Policy &amp; Planning</em></li>
+<li><em>Sustainability</em></li>
+<li><em>Scandinavian Journal of Public Health</em></li>
 </ul>
 </div>
 
