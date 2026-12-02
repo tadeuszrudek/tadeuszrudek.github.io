@@ -4,6 +4,26 @@
 <div class="pub-entry" data-pub-searchable>
   <div class="text-justify">{{ reference }}</div>
 
+  {%- capture clean_title -%}{{ entry.title | strip_bibtex }}{%- endcapture -%}
+  {%- assign author_list = entry.author | strip_bibtex | split: " and " -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "{% if entry.type == 'incollection' %}Chapter{% else %}ScholarlyArticle{% endif %}",
+    "name": {{ clean_title | jsonify }},
+    "headline": {{ clean_title | truncate: 110 | jsonify }},
+    "author": [{% for a in author_list %}{% assign parts = a | split: ", " %}{ "@type": "Person", "name": {{ parts[1] | append: " " | append: parts[0] | strip | jsonify }}{% if parts[0] == "Rudek" and parts[1] contains "T" %}, "@id": "{{ site.url }}{{ site.baseurl }}/#person"{% endif %} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "datePublished": "{{ entry.year }}",{% if entry.doi %}
+    "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ entry.doi | jsonify }} },
+    "url": "https://doi.org/{{ entry.doi }}",
+    "sameAs": "https://doi.org/{{ entry.doi }}",{% elsif entry.url %}
+    "url": {{ entry.url | jsonify }},{% endif %}{% if entry.pages %}
+    "pagination": {{ entry.pages | strip_bibtex | jsonify }},{% endif %}{% if entry.type == 'incollection' %}
+    "isPartOf": { "@type": "Book", "name": {{ entry.booktitle | strip_bibtex | jsonify }}{% if entry.publisher %}, "publisher": { "@type": "Organization", "name": {{ entry.publisher | strip_bibtex | jsonify }} }{% endif %} }{% else %}
+    "isPartOf": { "@type": "Periodical", "name": {{ entry.journal | strip_bibtex | jsonify }}{% if entry.volume %}, "volumeNumber": {{ entry.volume | jsonify }}{% endif %} }{% endif %}
+  }
+  </script>
+
   <!-- You can use the below to make your name bold -->
   <!-- <div class="text-justify">{{ reference | replace_first: 'Bryngelson, S. H.', '<b>Bryngelson, S. H.</b>' }}</div> -->
 
@@ -26,7 +46,7 @@
       {% if entry.type == 'unpublished' %}
       <a href="{{ entry.doi | prepend: 'https://arxiv.org/abs/' }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>
       {% else %}
-      <a href="{{ entry.doi | prepend: 'http://doi.org/' }}" target="_blank" class="btn-pill btn-doi">DOI</a>
+      <a href="{{ entry.doi | prepend: 'https://doi.org/' }}" target="_blank" class="btn-pill btn-doi">DOI</a>
       {% endif %}
     {% endif %}
 

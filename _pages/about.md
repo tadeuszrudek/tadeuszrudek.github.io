@@ -32,6 +32,19 @@ permalink: /about/
 </div>
 </div>
 
+<div class="section-card">
+<h3>At a glance</h3>
+<ul>
+<li><strong>Tadeusz Józef Rudek</strong> (Tadeusz J. Rudek, PhD) is a sociologist and Science and Technology Studies (STS) scholar, Assistant Professor at the Institute of Sociology, Jagiellonian University in Kraków, Poland.</li>
+<li>He received his PhD in sociological sciences with distinction from the Jagiellonian University in 2024, and has held research fellowships at Harvard University (STS Program), King's College London and ETH Zurich. He is a recipient of the Polish Minister of Science Scholarship for Outstanding Young Scientists.</li>
+<li>His research focuses on sociotechnical imaginaries, energy transitions and decarbonisation, maritime and coastal futures (Sea Societies, the Baltic Sea), and public health controversies such as vaccine hesitancy.</li>
+<li>He leads the <strong>Capturing Invisible LAB</strong> at the Jagiellonian University and co-organises the CI LAB Seminars series with Oliwia Mandrela.</li>
+<li>He is Principal Investigator (WP5 &amp; WP6 leader) in the Horizon Europe project <strong>PANTHEON</strong> on pathways to carbon neutrality in Europe and China, and a researcher in FAMOS (floating archipelagos), NEEDS Repowered and gEneSys; earlier, in VAX-TRUST (Horizon 2020).</li>
+<li>He serves on the boards of ISA Research Committee RC24 and ESA Research Network RN12 "Environment and Society", and reviews for journals including <em>Social Studies of Science</em>, <em>Science, Technology, &amp; Human Values</em> and <em>Energy Research &amp; Social Science</em>.</li>
+<li>ORCID: <a href="https://orcid.org/0000-0002-8498-614X">0000-0002-8498-614X</a> · Contact: <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+</ul>
+</div>
+
 {% if site.data.grants %}
 <div class="section-card">
 <h3>Grants</h3>

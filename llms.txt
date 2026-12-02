@@ -8,6 +8,8 @@ permalink: /llms.txt
 
 Full name: Tadeusz Józef Rudek. Contact: {{ site.email }}. Research fellowships at Harvard University, King's College London and ETH Zurich. Projects include FAMOS (floating archipelagos, blue economy), PANTHEON (Horizon Europe, EU–China decarbonisation pathways), VAX-TRUST and NEEDS Repowered.
 
+Full text of all pages, publications and blog posts in one file: [llms-full.txt]({{ site.url }}/llms-full.txt)
+
 ## Pages
 
 - [About]({{ site.url }}/about/): biography, education, grants and awards

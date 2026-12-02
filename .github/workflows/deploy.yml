@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # full history, so pages get real last-modified dates
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
@@ -54,3 +56,31 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    # Tell Bing (and other IndexNow engines) which pages changed in this deploy.
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Submit recently changed URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          from datetime import datetime, timedelta, timezone
+          site = "https://tadeuszrudek.github.io"
+          key = "86d03585abf7a0cbe1b1aee672d9438f"
+          xml = urllib.request.urlopen(site + "/sitemap.xml").read().decode()
+          cutoff = datetime.now(timezone.utc) - timedelta(days=3)
+          urls = {site + "/", site + "/llms.txt", site + "/llms-full.txt"}
+          for loc, mod in re.findall(r"<loc>(.*?)</loc>\s*(?:<lastmod>(.*?)</lastmod>)?", xml):
+              if mod and datetime.fromisoformat(mod.replace("Z", "+00:00")) >= cutoff:
+                  urls.add(loc)
+          body = json.dumps({"host": "tadeuszrudek.github.io", "key": key,
+                             "keyLocation": f"{site}/{key}.txt", "urlList": sorted(urls)}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              print(urllib.request.urlopen(req).status, len(urls), "URLs submitted")
+          except Exception as e:
+              print("IndexNow submission failed (non-fatal):", e)
+          PY

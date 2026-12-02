@@ -80,6 +80,22 @@
         "name": "Institute of Sociology, {{ site.institution | escape }}",
         "parentOrganization": { "@type": "CollegeOrUniversity", "name": "{{ site.institution | escape }}", "url": "https://en.uj.edu.pl" }
       },
+      "description": "Sociologist and Science and Technology Studies (STS) scholar at the Institute of Sociology, Jagiellonian University in Kraków, studying sociotechnical imaginaries, energy transitions, maritime futures and public health controversies.",
+      "nationality": { "@type": "Country", "name": "Poland" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Jagiellonian University", "url": "https://en.uj.edu.pl" },
+        { "@type": "CollegeOrUniversity", "name": "Harvard University", "description": "Research fellowship, Program on Science, Technology and Society" },
+        { "@type": "CollegeOrUniversity", "name": "King's College London", "description": "Research fellowship" },
+        { "@type": "CollegeOrUniversity", "name": "ETH Zurich", "description": "Research fellowship" }
+      ],
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "PhD", "name": "PhD in Sociological Sciences (with distinction)", "dateCreated": "2024", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Jagiellonian University" } },
+      "award": ["PhD with distinction, Jagiellonian University (2024)", "Polish Minister of Science Scholarship for Outstanding Young Scientists"],
+      "memberOf": [
+        { "@type": "Organization", "name": "Capturing Invisible LAB, Institute of Sociology, Jagiellonian University", "description": "Research lab led by Tadeusz J. Rudek" },
+        { "@type": "Organization", "name": "International Sociological Association, Research Committee RC24 Environment and Society", "description": "Board member" },
+        { "@type": "Organization", "name": "European Sociological Association, Research Network RN12 Environment and Society", "description": "Board member" }
+      ],
+      "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0002-8498-614X" },
       "knowsAbout": ["Science and Technology Studies", "Sociotechnical imaginaries", "Energy transition", "Decarbonisation", "Environmental sociology", "Sea Societies", "Maritime sociology", "Vaccine hesitancy", "Civic epistemologies"],
       "sameAs": [{% assign first = true %}{% for link in site.links %}{% if link[1] != "" and link[0] != "cv" %}{% unless first %}, {% endunless %}"{{ link[1] }}"{% assign first = false %}{% endif %}{% endfor %}]
     }
@@ -90,10 +106,12 @@
     "@type": "{% if page.url == '/' %}ProfilePage{% elsif page.layout == 'post' %}BlogPosting{% else %}WebPage{% endif %}",
     "name": "{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name | escape }}{% endif %}",
     "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-    "inLanguage": "en",
+    "inLanguage": "en",{% if page.last_modified_at and page.layout != 'post' %}
+    "dateModified": "{{ page.last_modified_at | date_to_xmlschema }}",{% endif %}
     "description": {{ page_description | jsonify }},{% if page.layout == 'post' %}
     "headline": {{ page.title | jsonify }},
     "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
     "mainEntityOfPage": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",{% if page_image %}
     "image": "{{ page_image }}",{% endif %}{% if page.keywords %}
     "keywords": {{ page.keywords | jsonify }},{% endif %}
