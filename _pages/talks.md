@@ -1,7 +1,7 @@
 ---
 title: "Talks"
 layout: gridlay
-description: "Talks, invited lectures and conference presentations by Tadeusz J. Rudek, including ESA 2026 Warsaw and EASST 2026 Kraków, on energy futures, the Baltic Sea and STS."
+description: "Talks, invited lectures, conference presentations and expert service by Tadeusz J. Rudek: ESA 2026, EASST 2026, Complex Networks 2026, foresight expertise and peer review for journals."
 permalink: /talks/
 ---
 
@@ -21,6 +21,22 @@ permalink: /talks/
 <li>Guest lecture: <em>Sociotechnical Imaginaries of Energy Transition in China and Taiwan</em>, Department of Social Anthropology, Université de Fribourg, Switzerland, 2023.</li>
 <li>Guest lecture: <em>Doing Sociotechnical Imaginaries Research in Taiwan</em>, International College of Innovation, Taipei, 2023.</li>
 <li>Panel: LEAP-RE Gender-Energy Nexus in the AU-EU #energytransition webinar, 2024.</li>
+</ul>
+</div>
+
+<div class="section-card">
+<h3>Expert Service</h3>
+<ul>
+<li>Invited expert: Foresight Lab <em>"Exploring Alternative Futures for mCDR Governance Towards 2035"</em>, organised by CASE – Center for Social and Economic Research within the Horizon Europe project SEAO2-CDR (Strategies for the Evaluation and Assessment of Ocean-based Carbon Dioxide Removal), Brussels, November 2026.</li>
+<li>Board member, International Sociological Association Research Committee RC24 <em>"Environment and Society"</em> (2026–).</li>
+<li>Board member, European Sociological Association Research Network RN12 <em>"Environment and Society"</em>.</li>
+</ul>
+
+<h4>Peer review for journals</h4>
+<ul>
+<li><em>Humanities and Social Sciences Communications</em> (Nature Portfolio)</li>
+<li><em>Energy Research &amp; Social Science</em></li>
+<li><em>Futures</em></li>
 </ul>
 </div>
 
