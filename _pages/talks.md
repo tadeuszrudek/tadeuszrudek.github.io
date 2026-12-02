@@ -29,6 +29,7 @@ permalink: /talks/
 
 <h4>2026</h4>
 <ul>
+<li><a href="https://complexnetworks.org/program/" target="_blank" rel="noopener">Complex Networks 2026</a>, Granada (2–4 December 2026). Rudek, T.J.*, Ludovico, N.* (Groningen University), Szlaga, A. <em>"Broader but Shallower: The Decarbonisation Paradox in Global Scientific Discourse."</em> Poster (* presenting authors). <a href="{{ site.baseurl }}{% post_url 2026-12-02-complex-networks-granada-decarbonisation-paradox %}">Read more</a>.</li>
 <li>ESA Conference, Warsaw (2026). Rudek, T.J., Mandrela, O., Ludovico, N. (Groningen University) <em>"Imagining the Baltic: Constructing Poland's Energy Future at Sea."</em></li>
 <li>ESA Conference, Warsaw (2026). Wagner, A., Mandrela, O., Rudek, T.J., Selwa, E. <em>"Enacting More-than-Human Futures of the Ocean: Persona Tool in Co-Design of Marine Technologies."</em></li>
 <li>ESA Conference, Warsaw (2026). Srebrna, E., Rudek, T.J. <em>"Unfolding Sociotechnical Imaginaries in a Local Community. Future in the Making — The Case of Energy Transition in Choczewo."</em></li>
