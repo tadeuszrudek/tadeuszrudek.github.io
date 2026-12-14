@@ -127,11 +127,16 @@
     "@type": "Event",
     "name": {{ page.event.name | jsonify }},
     "description": {{ page_description | jsonify }},
-    "startDate": "{{ page.event.start }}",
-    "endDate": "{{ page.event.end }}",
-    "eventStatus": "https://schema.org/EventScheduled",
+    "startDate": "{{ page.event.start }}",{% if page.event.end %}
+    "endDate": "{{ page.event.end }}",{% endif %}
+    "eventStatus": "https://schema.org/EventScheduled",{% if page.event.venue %}
+    "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+    "location": [
+      { "@type": "Place", "name": {{ page.event.venue | jsonify }}, "address": {{ page.event.address | jsonify }} },
+      { "@type": "VirtualLocation", "url": "{{ page.event.url }}" }
+    ],{% else %}
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-    "location": { "@type": "VirtualLocation", "url": "{{ page.event.url }}" },{% if page_image %}
+    "location": { "@type": "VirtualLocation", "url": "{{ page.event.url }}" },{% endif %}{% if page_image %}
     "image": "{{ page_image }}",{% endif %}
     "isAccessibleForFree": true,
     "performer": { "@type": "Person", "name": {{ page.event.speaker | jsonify }}, "affiliation": { "@type": "Organization", "name": {{ page.event.speaker_affiliation | jsonify }} } },
