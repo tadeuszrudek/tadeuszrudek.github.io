@@ -11,7 +11,6 @@ permalink: /talks/
 <div class="section-card">
 <h3>Public Talks</h3>
 <ul>
-<li>Panel: CASE Studies No. 18 <em>"Who Should Co-create the Transition? On Participation in Designing Climate Policies and Regulations"</em>, CASE – Center for Social and Economic Research, Warsaw and online, 16 December 2026.</li>
 <li>SPACESHIELD SUMMIT — <em>Energy Security and Nuclear Energy</em> Panelists: Agnieszka Ślązak-Gwizdała, Tadeusz Rudek (UJ), Piotr Hytroś (Energopomiar), Mariusz Dąbrowski (NCBJ).</li>
 </ul>
 </div>
@@ -19,6 +18,7 @@ permalink: /talks/
 <div class="section-card">
 <h3>Invited Talks</h3>
 <ul>
+<li>Panel: CASE Studies No. 18 <em>"Who Should Co-create the Transition? On Participation in Designing Climate Policies and Regulations"</em>, CASE – Center for Social and Economic Research, Warsaw and online, 16 December 2026.</li>
 <li>Guest lecture: <em>Sociotechnical Imaginaries of Energy Transition in China and Taiwan</em>, Department of Social Anthropology, Université de Fribourg, Switzerland, 2023.</li>
 <li>Guest lecture: <em>Doing Sociotechnical Imaginaries Research in Taiwan</em>, International College of Innovation, Taipei, 2023.</li>
 <li>Panel: LEAP-RE Gender-Energy Nexus in the AU-EU #energytransition webinar, 2024.</li>
