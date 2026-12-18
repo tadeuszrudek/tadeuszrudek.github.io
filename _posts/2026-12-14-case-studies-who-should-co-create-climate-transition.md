@@ -40,9 +40,9 @@ These questions are close to my own work. In the **PANTHEON** project, we've bee
 - **Maciej Lipiński**, Instytut Reform, analyses of strategic management of the energy transition, industrial decarbonisation and climate policy in Poland and the EU
 - **Mikołaj Robaczyński** (moderator), junior economist, CASE
 
-📅 **16 December 2026 (Wednesday)**
-🕙 **10:00** networking breakfast · **12:00** seminar and panel discussion
-📍 **No.34 Coffee & Breakfast-Brunch**, Nowolipki 13, Warsaw, and online on **Zoom**
+**16 December 2026 (Wednesday)**  
+**10:00** networking breakfast · **12:00** seminar and panel discussion  
+**No.34 Coffee & Breakfast-Brunch**, Nowolipki 13, Warsaw, and online on **Zoom**
 
 The discussion will be held in Polish. Registration for in-person and online participation: [lnkd.in/debJD3Vy](https://lnkd.in/debJD3Vy)
 

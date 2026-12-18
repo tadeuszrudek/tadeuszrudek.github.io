@@ -99,3 +99,11 @@ hr {
   border-top: 1px solid var(--border-color);
   margin: var(--space-8) 0;
 }
+
+// Justified text in blog posts
+[itemprop="articleBody"] p,
+[itemprop="articleBody"] li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}

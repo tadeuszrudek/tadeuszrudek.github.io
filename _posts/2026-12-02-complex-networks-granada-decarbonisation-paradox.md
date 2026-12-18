@@ -14,15 +14,15 @@ Today in **Granada**, three members of our **PANTHEON** team, **Dr Tadeusz J. Ru
 
 We traced the term across **15,446 Scopus records** from institutions in **China, the EU and the US**, spanning **1927–2025**. Early publications used it to describe the removal of carbon from iron. Around 2010, its meaning stabilised around sustainability. What happened next?
 
-🌍 **Research priorities grew more alike across regions.** Between 2010–2014 and 2020–2025, the measured difference between regional research portfolios fell by 89%. By the end of that period, urban energy systems and industrial decarbonisation were central themes in all three regions.
+**Research priorities grew more alike across regions.** Between 2010–2014 and 2020–2025, the measured difference between regional research portfolios fell by 89%. By the end of that period, urban energy systems and industrial decarbonisation were central themes in all three regions.
 
-🔗 **The field grew broader, while its themes became less connected.** We mapped 124 topics across 20 broad themes. Urban energy systems accounted for the largest share (26.4%), followed by hydrogen, carbon capture and industry (20.8%). Over time, research spread across more themes, yet the language used to discuss them showed less overlap.
+**The field grew broader, while its themes became less connected.** We mapped 124 topics across 20 broad themes. Urban energy systems accounted for the largest share (26.4%), followed by hydrogen, carbon capture and industry (20.8%). Over time, research spread across more themes, yet the language used to discuss them showed less overlap.
 
-👥 **Social goals remained at the margins.** The share of abstracts focused primarily on a social goal fell from 11.5% in 2010–2014 to 8.2% in 2015–2019, then recovered to 10% in 2020–2025. Even as the field widened, social goals received less attention at the end of the period than at the start.
+**Social goals remained at the margins.** The share of abstracts focused primarily on a social goal fell from 11.5% in 2010–2014 to 8.2% in 2015–2019, then recovered to 10% in 2020–2025. Even as the field widened, social goals received less attention at the end of the period than at the start.
 
 That leaves us with a question we keep coming back to at PANTHEON. **When researchers ask how a city can cut its emissions, how often do they also ask who can afford the changes and who gets to shape them?**
 
-📄 We hope to share the full paper with you soon! It's currently under review at *Humanities and Social Sciences Communications*, a Nature Portfolio journal.
+We hope to share the full paper with you soon! It's currently under review at *Humanities and Social Sciences Communications*, a Nature Portfolio journal.
 
 Warm greetings from Granada! 🇪🇸
 

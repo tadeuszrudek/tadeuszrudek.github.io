@@ -24,13 +24,13 @@ On **Thursday, 12 November 2026 (15:00–16:00 CET)**, the **CI LAB Seminars** s
 
 ## Seminar at a glance
 
-- 🎤 **Speaker:** Dr Magdalena Kuchler, Associate Professor/Docent, Uppsala University
-- 📌 **Title:** Mapping the Topographies of Power in Sociotechnical Imaginaries
-- 📅 **Date:** Thursday, 12 November 2026
-- 🕒 **Time:** 15:00–16:00 CET
-- 💻 **Format:** online seminar, CI LAB Seminars series
-- 📝 **Registration:** [join our seminars](https://forms.office.com/e/XqTUNkEPwS)
-- 👥 **Organising team:** Tadeusz Rudek & Oliwia Mandrela
+- **Speaker:** Dr Magdalena Kuchler, Associate Professor/Docent, Uppsala University
+- **Title:** Mapping the Topographies of Power in Sociotechnical Imaginaries
+- **Date:** Thursday, 12 November 2026
+- **Time:** 15:00–16:00 CET
+- **Format:** online seminar, CI LAB Seminars series
+- **Registration:** [join our seminars](https://forms.office.com/e/XqTUNkEPwS)
+- **Organising team:** Tadeusz Rudek & Oliwia Mandrela
 
 ## Power, materiality and collective agency in sociotechnical imaginaries
 
@@ -48,7 +48,7 @@ Join us for a discussion about the politics of imagining futures, the uneven dis
 
 This talk is part of the anniversary programme celebrating [five years of Capturing Invisible LAB]({{ site.baseurl }}{% post_url 2026-10-12-ci-seminars-lab-returns-five-year-anniversary %}).
 
-🔗 [Learn more about Magdalena Kuchler](https://www.uu.se/en/contact-and-organisation/staff?query=N15-1845)  
-🔗 [CI LAB Seminars programme](https://imagine-future.project.uj.edu.pl/en_GB/seminaria)
+[Learn more about Magdalena Kuchler](https://www.uu.se/en/contact-and-organisation/staff?query=N15-1845)  
+[CI LAB Seminars programme](https://imagine-future.project.uj.edu.pl/en_GB/seminaria)
 
 #CILabSeminars #SociotechnicalImaginaries #STS #EnergyTransition #JustTransition #UpperSilesia #UppsalaUniversity #JagiellonianUniversity

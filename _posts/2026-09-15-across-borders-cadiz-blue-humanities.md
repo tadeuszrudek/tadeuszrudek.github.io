@@ -7,7 +7,7 @@ image: /images/across-borders-cadiz-neptune-statue.jpeg
 image_alt: "A sculpture of Neptune with his trident, on display in a courtyard of the conference venue in Cádiz"
 ---
 
-🌊 Very grateful for the invitation to participate in the **11th Across Borders Conference, "A Sea of Words: Exploring Blue Humanities,"** hosted by the **Universidad de Cádiz**, part of the European University of the Seas (**SEA-EU**) alliance!
+Very grateful for the invitation to participate in the **11th Across Borders Conference, "A Sea of Words: Exploring Blue Humanities,"** hosted by the **Universidad de Cádiz**, part of the European University of the Seas (**SEA-EU**) alliance!
 
 It was a pleasure to present **"Are we ready to live on the sea?"**, co-authored with **Aleksandra Wagner** and **Oliwia Mandrela** and the **FAMOS Project**, and to think together with humanities scholars about our role in co-designing innovations from the earliest stages of their development.
 

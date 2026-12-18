@@ -7,17 +7,17 @@ image: /images/famos-nicosia-workshop-vr-headsets.jpeg
 image_alt: "Participants wearing VR headsets around a table with a hexagonal floating-archipelago board during the Nicosia co-design workshop"
 ---
 
-🌊 Last week, the **FAMOS-Project** team organised another co-design workshop on floating islands, this time in **Nicosia, Cyprus** 🇨🇾.
+🌊 Last week, the **FAMOS-Project** team organised another co-design workshop on floating islands, this time in **Nicosia, Cyprus**.
 
-Following our previous workshops in **Gdynia, Poland** 🇵🇱, and **Grimstad, Norway** 🇳🇴, we brought together Greek Cypriot and Turkish Cypriot participants, alongside diverse stakeholders, to explore a fundamental set of questions:
+Following our previous workshops in **Gdynia, Poland**, and **Grimstad, Norway**, we brought together Greek Cypriot and Turkish Cypriot participants, alongside diverse stakeholders, to explore a fundamental set of questions:
 
-💡 Why, what for, and for whom should floating archipelagos be developed in the Mediterranean Sea?
+Why, what for, and for whom should floating archipelagos be developed in the Mediterranean Sea?
 
-But we didn't stop at human perspectives! 🌊 We also invited a persona representing the Mediterranean Sea itself to the table, encouraging participants to imagine floating infrastructures from a more-than-human perspective.
+But we didn't stop at human perspectives! We also invited a persona representing the Mediterranean Sea itself to the table, encouraging participants to imagine floating infrastructures from a more-than-human perspective.
 
-🌊 Through Virtual Reality (VR), participants could also virtually walk across the proposed floating archipelagos, experiencing potential futures before they become reality and critically reflecting on their possibilities, challenges, and implications. It was an incredibly productive workshop, full of diverse perspectives, critical discussions, and creative ideas about the future of our seas!
+Through Virtual Reality (VR), participants could also virtually walk across the proposed floating archipelagos, experiencing potential futures before they become reality and critically reflecting on their possibilities, challenges, and implications. It was an incredibly productive workshop, full of diverse perspectives, critical discussions, and creative ideas about the future of our seas!
 
-🇮🇹 Next stop: Piombino, Italy! Stay tuned for our upcoming workshop and the FAMOS Co-Design Report, coming soon!
+Next stop: Piombino, Italy! Stay tuned for our upcoming workshop and the FAMOS Co-Design Report, coming soon!
 
 Greetings from Cyprus — Tadeusz Józef Rudek
 

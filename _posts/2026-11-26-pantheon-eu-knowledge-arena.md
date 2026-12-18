@@ -30,7 +30,7 @@ Today, our team at **Jagiellonian University** is bringing workshop participants
 
 Whether you took part last year or are joining us for the first time, we'd be glad to hear your perspective.
 
-🇨🇳 In **January 2027**, we'll continue the conversation in person at **Peking University in Beijing**, where **Arkadiusz Szlaga (史建辉)** and **Tadeusz Józef Rudek** will organise a PANTHEON Knowledge Arena with our Chinese partners. Stay tuned!
+In **January 2027**, we'll continue the conversation in person at **Peking University in Beijing**, where **Arkadiusz Szlaga (史建辉)** and **Tadeusz Józef Rudek** will organise a PANTHEON Knowledge Arena with our Chinese partners. Stay tuned!
 
 More about the project: [pantheon-decarbonisation.com](https://pantheon-decarbonisation.com) · [PANTHEON's reflexivity workshop in Amsterdam]({{ site.baseurl }}{% post_url 2026-09-24-pantheon-wp5-reflexivity-workshop-amsterdam %})
 

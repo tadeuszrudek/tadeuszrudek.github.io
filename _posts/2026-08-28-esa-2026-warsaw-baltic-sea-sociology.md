@@ -13,17 +13,17 @@ I am leaving with a head full of inspiration and ideas for future research, but 
 
 ### What our team presented
 
-🌊 We presented the first results of our modelling of the Baltic Sea's energy futures in the paper **"Imagining the Baltic: Constructing Poland's Energy Future at Sea."**
+We presented the first results of our modelling of the Baltic Sea's energy futures in the paper **"Imagining the Baltic: Constructing Poland's Energy Future at Sea."**
 
-🌊 **Emilia Srebrna** presented her excellent Master's thesis on how the energy transition is imagined, negotiated and experienced by the local community in [Choczewo]({{ site.baseurl }}/2026/07/11/emilia-srebrna-ma-defence-choczewo.html).
+**Emilia Srebrna** presented her excellent Master's thesis on how the energy transition is imagined, negotiated and experienced by the local community in [Choczewo]({{ site.baseurl }}/2026/07/11/emilia-srebrna-ma-defence-choczewo.html).
 
-🌊 Together with **Oliwia Mandrela**, we organised two sessions entitled **"Enacted and Contested Futures of the Ocean: Sea Societies, Marine Technologies, and Maritime Spaces."**
+Together with **Oliwia Mandrela**, we organised two sessions entitled **"Enacted and Contested Futures of the Ocean: Sea Societies, Marine Technologies, and Maritime Spaces."**
 
-🌊 We established cooperation with **RethinkBlue** and the **Maritime Sociology** research network, opening up exciting possibilities for future research on the social dimensions of seas and oceans.
+We established cooperation with **RethinkBlue** and the **Maritime Sociology** research network, opening up exciting possibilities for future research on the social dimensions of seas and oceans.
 
-🌊 I also had the pleasure of chairing several sessions on imagining the future, energy transitions, marine technologies and nuclear energy.
+I also had the pleasure of chairing several sessions on imagining the future, energy transitions, marine technologies and nuclear energy.
 
-🌊 I am grateful for the trust of ESA RN12 "Environment and Society" for letting me serve on the RN board for another 2 years!
+I am grateful for the trust of ESA RN12 "Environment and Society" for letting me serve on the RN board for another 2 years!
 
 ### Why this matters
 

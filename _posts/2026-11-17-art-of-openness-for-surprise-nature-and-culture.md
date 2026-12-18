@@ -70,7 +70,7 @@ Ultimately, the article is an invitation to think differently about what scienti
 
 Rudek, T. J., Wagner, A., Mandrela, O., Mielewczyk, M., Szlaga, A., Świątkiewicz-Mośny, M., & Polak, P. (2026). *The Art of Openness for Surprise: Observing Knowledge Production at Work.* Nature and Culture, 21(3), 289–322.
 
-🔗 [https://doi.org/10.3167/nc.2026.210305](https://doi.org/10.3167/nc.2026.210305)
+[https://doi.org/10.3167/nc.2026.210305](https://doi.org/10.3167/nc.2026.210305)
 
 More on the projects discussed in the paper: [PANTHEON's reflexivity workshop in Amsterdam]({{ site.baseurl }}{% post_url 2026-09-24-pantheon-wp5-reflexivity-workshop-amsterdam %}) · [FAMOS co-design workshop in Nicosia]({{ site.baseurl }}{% post_url 2026-10-22-famos-nicosia-cyprus-floating-archipelagos %}) · [all publications]({{ site.baseurl }}/publications/)
 

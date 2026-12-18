@@ -11,8 +11,8 @@ We will kick off this anniversary edition on **Thursday, 15 October 2026**, with
 
 Dr Takahashi will deliver a fascinating talk entitled **"Three Lions and a Unionist: Two Tours of the Fukushima Zone."**
 
-📅 15 October 2026 | 15:00–16:00 CEST  
-💻 Online
+15 October 2026 | 15:00–16:00 CEST  
+Online
 
 And this is just the beginning! Our anniversary programme will feature inspiring international scholars, including **Prof. Magdalena Kuchler** (Uppsala University), who will join us on **12 November** to explore the topographies of power in sociotechnical imaginaries.
 
@@ -20,4 +20,4 @@ Join us as we celebrate five years of interdisciplinary dialogue, critical inqui
 
 Everyone is warmly welcome!
 
-🔗 [Discover CI Seminars LAB](https://imagine-future.project.uj.edu.pl/en_GB/seminaria)
+[Discover CI Seminars LAB](https://imagine-future.project.uj.edu.pl/en_GB/seminaria)
